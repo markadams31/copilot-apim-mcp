@@ -29,3 +29,11 @@ explore/
 # Local tool settings
 .claude/
 .icon-packs/
+
+# Presentation build tooling (deck itself may be committed)
+docs/presentations/node_modules/
+docs/presentations/.venv-pptx/
+docs/presentations/slide-*.jpg
+docs/presentations/*.pdf
+docs/presentations/package-lock.json
+docs/presentations/.~lock.*
